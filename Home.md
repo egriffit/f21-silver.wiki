@@ -17,7 +17,7 @@
 12. [Expert Form - Create Advice](https://github.com/egriffit/f21-silver/wiki/Expert-Form--Create-Advice) <br/>
 13. [Expert Form - Create Source](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Create-Source) <br/>
 14. [Expert Form - Create User](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Create-User) <br/>
-15. [Expert Form -Log Out](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Log-Out)
+15. [Expert Form - Log Out](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Log-Out)
 
 
 
