@@ -3,21 +3,21 @@
 ## Introduction
 
 ## Table of Contents
-
-[Definitions and References](https://github.com/egriffit/f21-silver/wiki/Definitions-and-References)<br/>
-[Create a user and set goal](https://github.com/egriffit/f21-silver/wiki/Create-a-user-and-set-a-goal)<br/>
-View current workout status <br/>
-Create a workout plan <br/>
-View exercise information <br/>
-View nutrition status <br/>
-Create a meal <br/>
-Create a recipe <br/>
-View advice <br/>
-Expert Form - Log In <br/>
-Expert Form -Create Advice <br/>
-CExpert Form -reate Source <br/>
-Expert Form -Create User <br/>
-Expert Form -Log Out
+1. [Introduction](https://github.com/egriffit/f21-silver/wiki/Home#Introduction)
+2. [Definitions and References](https://github.com/egriffit/f21-silver/wiki/Definitions-and-References)
+3. [Create a user and set goal](https://github.com/egriffit/f21-silver/wiki/Create-a-user-and-set-a-goal)
+4. [View current workout status](https://github.com/egriffit/f21-silver/wiki/View-Current-Workout-Status)
+5. [Create a workout plan](https://github.com/egriffit/f21-silver/wiki/Create-a-Workout-Plan) 
+6. [View exercise information](https://github.com/egriffit/f21-silver/wiki/View-Exercise-Information)
+7. [View nutrition status](https://github.com/egriffit/f21-silver/wiki/View-nutrition-status) <br/>
+8. [Create a meal](https://github.com/egriffit/f21-silver/wiki/Create-a-meal) <br/>
+9. [Create a recipe](https://github.com/egriffit/f21-silver/wiki/Create-a-recipe) <br/>
+10. [View advice](https://github.com/egriffit/f21-silver/wiki/View-advice) <br/>
+11. [Expert Form - Log In](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Log-In) <br/>
+12. [Expert Form - Create Advice](https://github.com/egriffit/f21-silver/wiki/Expert-Form--Create-Advice) <br/>
+13. {Expert Form - Create Source](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Create-Source) <br/>
+14. [Expert Form - Create User](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Create-User) <br/>
+15. [Expert Form -Log Out](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Log-Out)
 
 
 
