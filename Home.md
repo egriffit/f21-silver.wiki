@@ -4,7 +4,7 @@
 
 ## Table of Contents
 
-Definitions and References <br/>
+[Definitions and References](https://github.com/egriffit/f21-silver/wiki/Definitions-and-References)<br/>
 Create a user and set goal<br/>
 View current workout status <br/>
 Create a workout plan <br/>
