@@ -5,7 +5,7 @@
 ## Table of Contents
 
 [Definitions and References](https://github.com/egriffit/f21-silver/wiki/Definitions-and-References)<br/>
-Create a user and set goal<br/>
+[Create a user and set goal](https://github.com/egriffit/f21-silver/wiki/Create-a-user-and-set-a-goal)<br/>
 View current workout status <br/>
 Create a workout plan <br/>
 View exercise information <br/>
