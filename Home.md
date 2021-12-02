@@ -8,6 +8,7 @@
 3. [Create a user and set goal](https://github.com/egriffit/f21-silver/wiki/Create-a-user-and-set-a-goal)
 4. [View current workout status](https://github.com/egriffit/f21-silver/wiki/View-Current-Workout-Status)
 5. [Create a workout plan](https://github.com/egriffit/f21-silver/wiki/Create-a-Workout-Plan) 
+6. [Complete a Workout](https://github.com/egriffit/f21-silver/wiki/Complete-a-Workout)
 6. [View exercise information](https://github.com/egriffit/f21-silver/wiki/View-Exercise-Information)
 7. [View nutrition status](https://github.com/egriffit/f21-silver/wiki/View-nutrition-status) <br/>
 8. [Create a meal](https://github.com/egriffit/f21-silver/wiki/Create-a-meal) <br/>
