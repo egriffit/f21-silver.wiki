@@ -7,7 +7,7 @@
 - [Definitions and References](https://github.com/egriffit/f21-silver/wiki/Definitions-and-References)
 - [Create a user and set goal](https://github.com/egriffit/f21-silver/wiki/Create-a-user-and-set-a-goal)
 - [Complete a Workout](https://github.com/egriffit/f21-silver/wiki/Complete-a-Workout)
-- [View exercise information](https://github.com/egriffit/f21-silver/wiki/View-Exercise-Information)
+- [View exercise information (Andrew)](https://github.com/egriffit/f21-silver/wiki/View-Exercise-Information)
 - [View nutrition status](https://github.com/egriffit/f21-silver/wiki/View-nutrition-status) <br/>
 - [Create a meal](https://github.com/egriffit/f21-silver/wiki/Create-a-meal) <br/>
 - [Create a recipe](https://github.com/egriffit/f21-silver/wiki/Create-a-recipe) <br/>
