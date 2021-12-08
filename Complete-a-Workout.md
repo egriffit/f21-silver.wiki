@@ -1,5 +1,7 @@
 Author: Edward Griffith
 
+# TODO: View a workout status (not in code yet)
+
 # Starting a Workout
 
 To start a workout, navigate to the exercise overview page on a day when a workout has not been completed. If no workout has been completed on the current day, a button will appear for starting a workout. Click the button to begin a workout on the current day.
