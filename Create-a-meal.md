@@ -2,10 +2,18 @@ Author: Peter Whitfield
 
 # Adding a Meal
 
-To add a meal, navigate to the nutrition overview page. Input a name into the "Create Meal" input box. The "Add Meal" button adds an entry of the entered name to the section titles "Today's Meals."
+To add a meal, navigate to the nutrition overview page. Input a name into the Create Meal input box and click on Add Meal. An entry will appear in the Today's Meals section.
+
+Once a meal is added, a section titled Status appears above the Today's Meals section. This area displays the user's consumed calories, carbohydrates, protein, and fat for the current day.
 
 TODO: Put screenshot of the nutrition overview page here
 
 # Editing a Meal
 
-Test.
+To edit a meal, click on the dropdown next to a meal displayed in the Today's Meals section. An input box for adding a food will appear. Input the name of a food and click Search. The Workout Companion will search for the entered food using external APIs and its own internal database. If results are found from either place, a clickable food item appears for each result. Once a food item is selected, the food's nutritional information is displayed and there are options to either add the food to the meal or cancel.
+
+Add the food to the meal. The nutritional overview page reappears, showing Today's Meals and foods added to each meal. The Status section is updated to show new calories, carbohydrates, protein, and fat values which include the added food.
+
+Note: If no results are found for entered food, there is a button to cancel. Once pressed, nutritional overview page and the input box for adding a food reappears.
+
+TODO: Put screenshot of food search results here
