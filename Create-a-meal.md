@@ -21,3 +21,5 @@ TODO: Put screenshot of food search results here
 # Remove all Meals
 
 To remove all meals, open the Create Meal dropdown. Click on the Remove All Meals button. No meals will be displayed in the Today's Meals section and the Status section will disappear.
+
+TODO: Put a screenshot showing the Remove All Meals button here
