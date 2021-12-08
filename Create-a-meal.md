@@ -2,7 +2,7 @@ Author: Peter Whitfield
 
 # Adding a Meal
 
-To add a meal, navigate to the nutrition overview page. Input a name into the Create Meal input box and click on Add Meal. An entry will appear in the Today's Meals section.
+To add a meal, navigate to the nutrition overview page and open the Create Meal dropdown. Input a name into the Create Meal input box and click on Add Meal. An entry will appear in the Today's Meals section.
 
 Once a meal is added, a section titled Status appears above the Today's Meals section. This area displays the user's consumed calories, carbohydrates, protein, and fat for the current day.
 
@@ -17,3 +17,7 @@ Add the food to the meal. The nutritional overview page reappears, showing Today
 Note: If no results are found for entered food, there is a button to cancel. Once pressed, nutritional overview page and the input box for adding a food reappears.
 
 TODO: Put screenshot of food search results here
+
+# Remove all Meals
+
+To remove all meals, open the Create Meal dropdown. Click on the Remove All Meals button. No meals will be displayed in the Today's Meals section and the Status section will disappear.
