@@ -3,3 +3,5 @@ The Assessment View provides an overview of the user's progress. They can see th
 
 # View Advice
 The Advice View provides users with expert advice related to their goals. By expanding the advice button, they can see specific pieces of advice developed by expert users.
+
+![Viewing Status](https://github.com/egriffit/f21-silver/blob/main/documentation/images/assessmentView/Screenshot_20211210-171246_workout_companion.jpg)
