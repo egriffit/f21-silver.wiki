@@ -6,7 +6,7 @@ To add a meal, navigate to the nutrition overview page and open the Create Meal 
 
 Once a meal is added, a section titled Status appears above the Today's Meals section. This area displays the user's consumed calories, carbohydrates, protein, and fat for the current day.
 
-TODO: Put screenshot of an empty nutrition overview page here
+![Empty Nutrition Overview](https://github.com/egriffit/f21-silver/blob/main/documentation/images/empty_nutrition_overview.png)
 
 # Editing a Meal
 
