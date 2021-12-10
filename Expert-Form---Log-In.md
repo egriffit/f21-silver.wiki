@@ -1,3 +1,4 @@
+Author: Jacob Conner
 # Log In 
 The Expert Advice form makes use of sessions to determine if a user has been successfully authenticated. Users that have not successfully authenticated will be greeted with the login page when attempting to go to any page in the expert form as shown below.
 ![Login Form](https://github.com/egriffit/f21-silver/blob/main/documentation/images/expertform/ExpertForm_login.png)
