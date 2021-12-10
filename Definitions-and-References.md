@@ -1,3 +1,4 @@
+Author: Hayden Plemmons
 # Definitions
 
 Android:  A mobile operating system based on a modified version of linux
