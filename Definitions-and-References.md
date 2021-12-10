@@ -1,44 +1,82 @@
 # Definitions
 
 Android:  a mobile operating system based on a modified version of linux
+
 API:  Application Programming Interface – software intermediary that allows two applications to talk to each other
+
 Back-end:  development of the server application and database that works behind the scenes in the application to deliver information to the user. 
+
 BMI:  Body Mass Index – body mass in kilograms divided by the square of a person’s height.
+
 Carbohydrate:  macronutrient - any of a large group of organic compounds occurring in foods and living tissues and including sugars, starch, and cellulose. They contain hydrogen and oxygen in the same ratio as water (2:1) and typically can be broken down to release energy in the animal body.[10]
+
 Deload: a reduction in weight lifted for a period of time, usually one week, to allow the muscles time to recover. 
+
 Express:  a webserver that runs on NodeJS
+
 Fat:  macronutrient made up of esters of fatty acids needed for the absorption of fat-soluble vitamins, brain function, blood clotting, inflammation and insulation. Contain more than twice the number of calories per gram of carbohydrates or protein [11]
-Front-end:  development of the graphic user interface that the user interacts with
+
+Front-end:  development of the graphic user interface with which the user interacts.
+
 GET Request:  a common HTTP method to retrieve data from a web server. 
+
 GUI:  Graphical User Interface – the icons, menus, and buttons that manage the interaction with an application. 
+
 HTTP Request: A message sent using the Hypertext Transfer Protocol, requesting some object.
-Java:  high level, class based object-oriented programming language designed to have as few implementation dependencies as possible
+
+Java:  high level, class based object-oriented programming language designed to have as few implementation dependencies as possible.
+
 JavaScript:  a scripting programming language used for both client-side and server-side to allow webpages to be interactive. 
-Jetpack Compose – an Android UI development library that uses composable functions to create GUI elements instead of XMLfiles
-JVM:  Java virtual machine – virtual machine that enables a computer to run java programs
+
+Jetpack Compose – an Android UI development library that uses composable functions to create GUI elements instead of XMLfiles.
+
+JVM:  Java virtual machine – virtual machine that enables a computer to run java programs.
+
 Kotlin: a statically typed, general purpose programming language to work with Java and the JVM. 
-Macronutrient: A type of food required in large amounts in a diet (carbohydrate, fat, protein)
+
+Macronutrient: A type of food required in large amounts in a diet (carbohydrate, fat, protein).
+
 Meals: A collection of foods consumed at a set time of day, such as breakfast, lunch, dinner, snack. 
-MongoDB:  a NoSQL database that stores data records in collections
-Mongoose:  a JavaScript library for connecting to MongoDB
+
+MongoDB:  a NoSQL database that stores data records in collections.
+
+Mongoose:  a JavaScript library for connecting to MongoDB.
+
 NodeJS:  JavaScript backend that runs on the V8 engine and executes javascript outside the browser. 
+
 NoSQL database:  a database that has a mechanism for storage and retrieval of data that is made through methods other than tables. 
-Obese: A BMI greater than 30
-ORM:  Object Relational Mapping – a technique for mapping tables in the database to objects
-Overweight:  a BMI between 25 – 30
+
+Obese: A BMI greater than 30.
+
+ORM:  Object Relational Mapping – a technique for mapping tables in the database to objects.
+
+Overweight:  a BMI between 25 – 30.
+
 Plateau:  A point when progress is not being made during a lift. Typically, repeated practice of an exercise leads to the performer increasing the number of reps or weight they can perform. A plateau is when they no longer see an increase.
+
 Protein: a macronutrient that is essential to building muscle mass. It is commonly found in animal products, though is also present in other sources, such as nuts and legumes.[9]
-Recipe: A collection of foods
+
+Recipe: A collection of foods.
+
 Relational Database: a database that stores and provides access to data points that are related to one another. 
+
 Repetition (Rep): The performance of a single exercise, like doing a pull up.
-Retrofit: a library that enables android applications to connect to an API
+
+Retrofit: a library that enables android applications to connect to an API.
+
 RoomDatabase:  an ORM library that maps database objects in SQLite to java objects. 
+
 Set: A group of repetitions done at once. These are typically followed by periods of rest.
+
 Spotter: An individual that watches over someone performing an exercise to ensure there is no injury in case of an accident, or fatigue, while exercising.
+
 SQL:  Structured Query Language. A programming language designed to interact with relational database systems.
+
 SQLite:  a relational database management system that is embedded into the application. 
-View: The visual interface components of the graphical user interface
-Virtual Machine:  software-based emulation of a computer system
+
+View: The visual interface components of the graphical user interface.
+
+Virtual Machine:  software-based emulation of a computer system.
 
 
 # References
