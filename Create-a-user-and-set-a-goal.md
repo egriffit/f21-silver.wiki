@@ -1,4 +1,4 @@
-#### Author: Daniel Simmons
+Author: Daniel Simmons
 # Creating a User
 
 Upon loading the application for the first time, users will be met with a user form. This short survey will be completed, and data will be stored locally. Upon entering information in all of the text fields, users will be taken to the goals landing page.
