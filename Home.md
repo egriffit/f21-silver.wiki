@@ -1,3 +1,4 @@
+Author: Daniel Simmons
 # Workout Companion Application
 
 ## Introduction
