@@ -12,7 +12,7 @@ This application will have users set a goal and support efforts towards that goa
 ## Table of Contents
 - [Introduction (Daniel)](https://github.com/egriffit/f21-silver/wiki#introduction)
 - [Definitions and References (Hayden)](https://github.com/egriffit/f21-silver/wiki/Definitions-and-References)
-- [Create a User and set Goal (Daniel)](https://github.com/egriffit/f21-silver/wiki/Create-a-user-and-set-a-goal)
+- [Create a User and Set a Goal (Daniel)](https://github.com/egriffit/f21-silver/wiki/Create-a-user-and-set-a-goal)
 - [Complete a Workout (Edward)](https://github.com/egriffit/f21-silver/wiki/Complete-a-Workout)
 - [View Exercise Information (Andrew)](https://github.com/egriffit/f21-silver/wiki/View-Exercise-Information)
 - [Create a Meal (Peter)](https://github.com/egriffit/f21-silver/wiki/Create-a-meal) <br/>
