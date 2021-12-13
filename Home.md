@@ -24,6 +24,6 @@ This application will have users set a goal and support efforts towards that goa
 - [Expert Form - Create Source (Jacob)](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Create-Source) <br/>
 - [Expert Form - Create User (Jacob)](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Create-User) <br/>
 - [Expert Form - Log Out (Jacob)](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Log-Out)
-- [View Exercise Info (Andrew)](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Log-Out)
-- [View Nutrition Status (Hayden)](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Log-Out)
+- [View Exercise Information (Andrew)](https://github.com/egriffit/f21-silver/wiki/View-Exercise-Information)
+- [View Nutrition Status (Hayden)](https://github.com/egriffit/f21-silver/wiki/View-Nutrition-Status)
 
