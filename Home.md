@@ -15,9 +15,9 @@ This application will have users set a goal and support efforts towards that goa
 - [Create a User and set Goal (Daniel)](https://github.com/egriffit/f21-silver/wiki/Create-a-user-and-set-a-goal)
 - [Complete a Workout (Edward)](https://github.com/egriffit/f21-silver/wiki/Complete-a-Workout)
 - [View Exercise Information (Andrew)](https://github.com/egriffit/f21-silver/wiki/View-Exercise-Information)
-- [View Nutrition Status (Hayden)](https://github.com/egriffit/f21-silver/wiki/View-nutrition-status) <br/>
 - [Create a Meal (Peter)](https://github.com/egriffit/f21-silver/wiki/Create-a-meal) <br/>
 - [Create a Recipe (Peter)](https://github.com/egriffit/f21-silver/wiki/Create-a-recipe) <br/>
+- [View Nutrition Status (Hayden)](https://github.com/egriffit/f21-silver/wiki/View-nutrition-status) <br/>
 - [Viewing Status (Edward)](https://github.com/egriffit/f21-silver/wiki/Viewing-Status) <br/>
 - [Expert Form - Log In (Jacob)](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Log-In) <br/>
 - [Expert Form - Create Advice (Jacob)](https://github.com/egriffit/f21-silver/wiki/Expert-Form--Create-Advice) <br/>
