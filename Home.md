@@ -18,7 +18,7 @@ This application will have users set a goal and support efforts towards that goa
 - [View Nutrition Status (Hayden)](https://github.com/egriffit/f21-silver/wiki/View-nutrition-status) <br/>
 - [Create a Meal (Peter)](https://github.com/egriffit/f21-silver/wiki/Create-a-meal) <br/>
 - [Create a Recipe (Peter)](https://github.com/egriffit/f21-silver/wiki/Create-a-recipe) <br/>
-- [View Status (Edward)](https://github.com/egriffit/f21-silver/wiki/Viewing-Status) <br/>
+- [Viewing Status (Edward)](https://github.com/egriffit/f21-silver/wiki/Viewing-Status) <br/>
 - [Expert Form - Log In (Jacob)](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Log-In) <br/>
 - [Expert Form - Create Advice (Jacob)](https://github.com/egriffit/f21-silver/wiki/Expert-Form--Create-Advice) <br/>
 - [Expert Form - Create Source (Jacob)](https://github.com/egriffit/f21-silver/wiki/Expert-Form---Create-Source) <br/>
